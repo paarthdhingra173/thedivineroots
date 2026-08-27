@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Bhagavad Gita | Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                🕉️ Bhagavad Gita
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="services.html">Services</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="active">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Header -->
+
+    <section class="page-header">
+
+        <h1>Contact & Purchase</h1>
+
+        <p>
+            Get your copy of Bhagavad Gita and begin your journey.
+        </p>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section class="contact-section">
+
+
+        <!-- Contact Info -->
+
+        <div class="contact-info">
+
+            <p class="small-title">
+                GET IN TOUCH
+            </p>
+
+            <h2>Bring the Wisdom Home</h2>
+
+            <p>
+                If you would like to purchase a copy of Bhagavad Gita
+                or have any questions about our learning services,
+                feel free to contact us.
+            </p>
+
+
+            <div class="contact-item">
+
+                <span>📍</span>
+
+                <div>
+                    <h3>Address</h3>
+                    <p>New Delhi, India</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span>📞</span>
+
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <span>✉️</span>
+
+                <div>
+                    <h3>Email</h3>
+                    <p>info@bhagavadgita.com</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- Form -->
+
+        <div class="contact-form">
+
+            <h2>Purchase / Enquiry Form</h2>
+
+            <form onsubmit="submitForm(event)">
+
+                <div class="form-group">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Select Book
+                    </label>
+
+                    <select id="book">
+
+                        <option>
+                            Bhagavad Gita - English
+                        </option>
+
+                        <option>
+                            Bhagavad Gita - Hindi
+                        </option>
+
+                        <option>
+                            Bhagavad Gita - Sanskrit & Hindi
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Quantity
+                    </label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        min="1"
+                        value="1"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn">
+
+                    Submit Enquiry
+
+                </button>
+
+
+                <p id="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Purchase Information -->
+
+    <section class="purchase">
+
+        <div class="section-title">
+
+            <p>GET YOUR COPY</p>
+
+            <h2>Bhagavad Gita Editions</h2>
+
+        </div>
+
+
+        <div class="book-grid">
+
+
+            <div class="book-card">
+
+                <div class="book-icon">
+                    📕
+                </div>
+
+                <h3>English Edition</h3>
+
+                <p>
+                    Bhagavad Gita with simple English explanations.
+                </p>
+
+                <h4>Available</h4>
+
+                <a href="#form" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <div class="book-icon">
+                    📗
+                </div>
+
+                <h3>Hindi Edition</h3>
+
+                <p>
+                    Bhagavad Gita with easy-to-understand Hindi meaning.
+                </p>
+
+                <h4>Available</h4>
+
+                <a href="#form" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+
+            <div class="book-card">
+
+                <div class="book-icon">
+                    📘
+                </div>
+
+                <h3>Sanskrit & Hindi</h3>
+
+                <p>
+                    Original Sanskrit shlokas with Hindi explanations.
+                </p>
+
+                <h4>Available</h4>
+
+                <a href="#form" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>🕉️ Bhagavad Gita</h2>
+
+            <p>
+                A journey from confusion to clarity,
+                from action to wisdom.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Bhagavad Gita. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1050 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #fffaf0;
+    color: #3b2614;
+    line-height: 1.7;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    width: 100%;
+    background: #3d1f0d;
+}
+
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    color: #f5c76b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+.nav-links a {
+    color: white;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #f5c76b;
+}
+
+
+.menu-btn {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(60, 27, 7, 0.75),
+            rgba(60, 27, 7, 0.75)
+        ),
+        linear-gradient(135deg, #8b4513, #e3a43b);
+
+    color: white;
+}
+
+
+.hero-content {
+    max-width: 800px;
+    padding: 30px;
+}
+
+
+.small-title {
+    color: #c88722;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+
+.hero .small-title {
+    color: #f5c76b;
+}
+
+
+.hero h1 {
+    font-size: 70px;
+    margin: 10px 0;
+}
+
+
+.hero h2 {
+    color: #f5c76b;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+
+.btn {
+    display: inline-block;
+
+    background: #c88722;
+    color: white;
+
+    padding: 12px 28px;
+
+    border-radius: 5px;
+
+    border: none;
+
+    font-family: inherit;
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background: #9e6416;
+    transform: translateY(-2px);
+}
+
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #f5c76b;
+    margin-left: 10px;
+}
+
+
+.btn-outline:hover {
+    background: #c88722;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    padding: 80px 7%;
+}
+
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+
+.section-title p {
+    color: #c88722;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+.section-title h2 {
+    font-size: 38px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   INTRO
+========================= */
+
+.intro {
+    background: #fffaf0;
+}
+
+
+.intro-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+.intro-box {
+    background: white;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    border-radius: 8px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+
+.intro-box h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+
+/* =========================
+   QUOTE
+========================= */
+
+.quote-section {
+    background: #f4e4c1;
+    text-align: center;
+}
+
+
+.quote {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+.quote span {
+    font-size: 70px;
+    color: #c88722;
+}
+
+
+.quote p {
+    font-size: 25px;
+    font-style: italic;
+}
+
+
+.quote h4 {
+    margin-top: 15px;
+    color: #81500e;
+}
+
+
+/* =========================
+   CHAPTERS
+========================= */
+
+.chapters {
+    background: #fff;
+}
+
+
+.chapter-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.chapter-card {
+    position: relative;
+
+    padding: 30px;
+
+    background: #fffaf0;
+
+    border-left: 5px solid #c88722;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+
+.chapter-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+.chapter-card span {
+    color: #c88722;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+.chapter-card h3 {
+    font-size: 19px;
+    margin: 5px 0;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #542b10,
+            #8a4b18
+        );
+
+    color: white;
+}
+
+
+.cta h2 {
+    font-size: 40px;
+}
+
+
+.cta p {
+    margin: 10px auto 25px;
+}
+
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.page-header {
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background:
+        linear-gradient(
+            rgba(61,31,13,0.88),
+            rgba(61,31,13,0.88)
+        ),
+        linear-gradient(135deg, #a86616, #f0bd52);
+
+    color: white;
+}
+
+
+.page-header h1 {
+    font-size: 50px;
+}
+
+
+.page-header p {
+    font-size: 18px;
+    color: #f5c76b;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-section {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+
+.about-image {
+    min-height: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle,
+            #f5c76b,
+            #9c5713
+        );
+
+    border-radius: 10px;
+}
+
+
+.om-symbol {
+    font-size: 170px;
+    color: white;
+}
+
+
+.about-text h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   TEACHINGS
+========================= */
+
+.teachings {
+    background: #fff4dc;
+}
+
+
+.teaching-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.teaching-card {
+    background: white;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    border-radius: 8px;
+}
+
+
+.teaching-card > div {
+    font-size: 40px;
+}
+
+
+.teaching-card h3 {
+    margin: 10px 0;
+}
+
+
+/* =========================
+   ABOUT POINTS
+========================= */
+
+.about-points {
+    max-width: 900px;
+    margin: auto;
+
+    text-align: center;
+}
+
+
+.about-points h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+
+.points {
+    text-align: left;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+}
+
+
+.points p {
+    background: #fff4dc;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.services {
+    background: #fffaf0;
+}
+
+
+.service-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+.service-card {
+    text-align: center;
+
+    background: white;
+
+    padding: 35px 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.service-icon {
+    font-size: 50px;
+}
+
+
+.service-card h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+
+.service-btn {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #a66717;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   SHLOKA
+========================= */
+
+.shloka-section {
+    background: #f4e4c1;
+}
+
+
+.shloka-card {
+    max-width: 850px;
+    margin: auto;
+
+    background: white;
+
+    padding: 45px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+
+.sanskrit {
+    font-size: 24px;
+
+    line-height: 2;
+
+    color: #7d430c;
+
+    margin: 25px 0;
+}
+
+
+.meaning-box {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background: #fff4dc;
+
+    border-left: 5px solid #c88722;
+
+    text-align: left;
+}
+
+
+/* =========================
+   CHAPTER LEARNING
+========================= */
+
+.chapter-learning {
+    background: white;
+}
+
+
+.learning-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+
+.learning-list div {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 18px;
+
+    margin-bottom: 10px;
+
+    background: #fffaf0;
+
+    border-radius: 5px;
+}
+
+
+.learning-list strong {
+    color: #a66717;
+
+    min-width: 100px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+}
+
+
+.contact-info h2 {
+    font-size: 40px;
+    margin: 10px 0 20px;
+}
+
+
+.contact-item {
+    display: flex;
+    gap: 20px;
+
+    margin-top: 25px;
+
+    align-items: center;
+}
+
+
+.contact-item > span {
+    font-size: 35px;
+}
+
+
+.contact-item h3 {
+    color: #a66717;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.contact-form {
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+
+.contact-form h2 {
+    margin-bottom: 25px;
+}
+
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 5px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #c88722;
+}
+
+
+#form-message {
+    margin-top: 15px;
+
+    color: green;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   BOOKS
+========================= */
+
+.purchase {
+    background: #fff4dc;
+}
+
+
+.book-grid {
+    max-width: 1000px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.book-card {
+    text-align: center;
+
+    background: white;
+
+    padding: 35px 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.book-icon {
+    font-size: 70px;
+}
+
+
+.book-card h3 {
+    margin: 10px 0;
+}
+
+
+.book-card h4 {
+    color: #a66717;
+
+    margin: 15px 0;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #3d1f0d;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.footer-content {
+    padding: 50px 20px;
+}
+
+
+.footer-content h2 {
+    color: #f5c76b;
+}
+
+
+.footer-links {
+    margin-top: 20px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+
+.footer-links a {
+    color: white;
+}
+
+
+.footer-links a:hover {
+    color: #f5c76b;
+}
+
+
+.copyright {
+    padding: 15px;
+
+    background: #291407;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+        left: 0;
+
+        width: 100%;
+
+        background: #3d1f0d;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 20px;
+
+        gap: 15px;
+
+        z-index: 100;
+    }
+
+
+    .nav-links.show {
+        display: flex;
+    }
+
+
+    .menu-btn {
+        display: block;
+    }
+
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+
+    .intro-content,
+    .chapter-grid,
+    .service-grid,
+    .teaching-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .about-section,
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+
+    .book-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 60px 5%;
+    }
+
+
+    .hero {
+        min-height: 550px;
+    }
+
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+
+    .hero p {
+        font-size: 16px;
+    }
+
+
+    .btn {
+        padding: 10px 20px;
+    }
+
+
+    .btn-outline {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+
+    .page-header h1 {
+        font-size: 38px;
+    }
+
+
+    .intro-content,
+    .chapter-grid,
+    .service-grid,
+    .teaching-grid,
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .points {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-text h2 {
+        font-size: 32px;
+    }
+
+
+    .learning-list div {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+
+    .shloka-card {
+        padding: 25px 15px;
+    }
+
+
+    .sanskrit {
+        font-size: 18px;
+    }
+
+
+    .quote p {
+        font-size: 20px;
+    }
+
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}
